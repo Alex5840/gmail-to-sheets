@@ -1,0 +1,6 @@
+venv/
+credentials/
+token.pickle
+state.json
+__pycache__/
+.DS_Store
